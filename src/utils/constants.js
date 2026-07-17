@@ -15,8 +15,8 @@ export const BRAND = {
 
 // ------- CONTACT (edit these values) ------
 export const CONTACT = {
-  whatsapp: '919945772061',                   // with country code, no +
-  phone: '+91 99457 72061',
+  whatsapp: '917447715057',                   // with country code, no +
+  phone: '+91 7447715057',
   email: 'akrpvcpanelspvtltd@gmail.com',             // ← replace with your email
   address: 'No.46/1, 2nd Cross, parvathi nagar, Vinayak Layout, Medahalli, Bengaluru, Karnataka 560049', // ← replace with your address
   mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3887.1256383375826!2d77.71471990983827!3d13.027670313595163!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae11646544e6a5%3A0x691ce675a27f455d!2sAKR%20PVC%20PANELS%20PVT%20LTD.!5e0!3m2!1sen!2sin!4v1781009419048!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade',                            // ← paste your Google Maps iframe src URL here
